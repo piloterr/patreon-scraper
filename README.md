@@ -199,22 +199,22 @@ Response shape with placeholder values — field names follow the API reference.
 | `creator` | object |  |
 | `creator.id` | string |  |
 | `creator.url` | string |  |
-| `creator.about` | object |  |
+| `creator.about` | null |  |
 | `creator.avatar` | string |  |
 | `creator.full_name` | string |  |
-| `creator.social_connections` | object |  |
+| `creator.social_connections` | null |  |
 | `is_nsfw` | boolean |  |
 | `rewards[]` | object[] |  |
 | `rewards[].id` | string |  |
-| `rewards[].url` | object |  |
-| `rewards[].title` | object |  |
-| `rewards[].published` | object |  |
+| `rewards[].url` | null |  |
+| `rewards[].title` | null |  |
+| `rewards[].published` | null |  |
 | `rewards[].description` | string |  |
 | `rewards[].amount_cents` | integer |  |
-| `rewards[].patron_count` | object |  |
+| `rewards[].patron_count` | null |  |
 | `summary` | string |  |
 | `currency` | string |  |
-| `one_liner` | object |  |
+| `one_liner` | null |  |
 | `created_at` | string |  |
 
 ## Patreon Search API
@@ -353,10 +353,10 @@ Response shape with placeholder values — field names follow the API reference.
 | `results[].thumb` | string |  |
 | `results[].avatar` | string |  |
 | `results[].is_nsfw` | boolean |  |
-| `results[].summary` | object |  |
+| `results[].summary` | null |  |
 | `results[].post_count` | integer |  |
 | `results[].creator_name` | string |  |
-| `results[].patron_count` | object |  |
+| `results[].patron_count` | null |  |
 | `results[].creation_name` | string |  |
 | `results[].primary_theme_color` | string |  |
 | `pagination` | object |  |
