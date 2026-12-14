@@ -272,7 +272,7 @@ type PatreonSearch = {
   pagination?: {
     next?: string;
     page?: number;
-    prev?: string;
+    prev?: unknown;
     hits_total?: number;
     pages_total?: number;
     has_next_page?: boolean;
@@ -362,7 +362,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
-| `pagination.prev` | string |  |
+| `pagination.prev` | null |  |
 | `pagination.hits_total` | integer |  |
 | `pagination.pages_total` | integer |  |
 | `pagination.has_next_page` | boolean |  |
